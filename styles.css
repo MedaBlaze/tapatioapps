@@ -516,71 +516,80 @@ h1 span, .section-heading h2 span, .contact-card h2 span { color: var(--cyan-dar
 .portfolio-copy .turbia-card-actions .text-link { margin-top: 0; }
 .portfolio-note { margin: 24px 0 0; color: var(--ink-soft); font-size: 11px; text-align: center; }
 
-.turbia-page { --turbia-bg: #101317; --turbia-panel: #181d21; --turbia-text: #f0eee7; --turbia-muted: #a7aaa8; --turbia-gold: #d3aa50; background: var(--turbia-bg); color: var(--turbia-text); }
-.turbia-page .site-header { position: relative; z-index: 4; border-color: rgba(224, 222, 209, .13); background: rgba(16, 19, 23, .96); }
+.turbia-page { --turbia-bg: #0c1115; --turbia-panel: #171e22; --turbia-text: #f3efe5; --turbia-muted: #a2aaa8; --turbia-gold: #efbd4f; background: var(--turbia-bg); color: var(--turbia-text); }
+.turbia-page .site-header { position: relative; z-index: 4; border-color: rgba(224, 222, 209, .13); background: #0c1115; }
 .turbia-page .brand-name { color: var(--turbia-text); }
-.turbia-page .brand-name span { color: #42d8e2; }
+.turbia-page .brand-name span { color: var(--turbia-gold); }
 .turbia-page .navigation { color: #d8d8d2; }
 .turbia-page .navigation a:hover { color: var(--turbia-gold); }
 .turbia-page .navigation .nav-cta { border-color: rgba(224, 222, 209, .24); }
 .turbia-page .menu-toggle { border-color: rgba(224, 222, 209, .28); }
 .turbia-page .menu-toggle span { background: var(--turbia-text); }
 .turbia-page .navigation.is-open { border-color: rgba(224, 222, 209, .16); background: #12171b; }
-.turbia-hero { position: relative; overflow: hidden; padding: 82px 0 68px; background: radial-gradient(ellipse at 79% 46%, rgba(128, 103, 53, .2), transparent 40%), linear-gradient(135deg, #12171c, #101317 64%); }
-.turbia-hero-inner { display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 7%; }
+.turbia-hero { position: relative; overflow: hidden; padding: 65px 0 56px; background: radial-gradient(ellipse at 79% 45%, rgba(192, 139, 43, .14), transparent 38%), linear-gradient(135deg, #151b1e, #0c1115 67%); }
+.turbia-hero::before { position: absolute; inset: 0; background-image: linear-gradient(rgba(242, 235, 219, .025) 1px, transparent 1px), linear-gradient(90deg, rgba(242, 235, 219, .025) 1px, transparent 1px); background-size: 64px 64px; content: ""; mask-image: linear-gradient(90deg, transparent, #000 76%); pointer-events: none; }
+.turbia-hero-inner { position: relative; display: grid; grid-template-columns: .86fr 1.14fr; align-items: center; gap: 5%; }
 .turbia-hero-copy { position: relative; z-index: 1; }
-.turbia-eyebrow, .turbia-kicker { display: flex; align-items: center; gap: 10px; margin: 0 0 21px; color: var(--turbia-muted); font-size: 9px; font-weight: 700; letter-spacing: .14em; }
-.turbia-eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: var(--turbia-gold); box-shadow: 0 0 0 4px rgba(211, 170, 80, .16); }
-.turbia-hero h1 { margin: 0 0 17px; color: var(--turbia-text); font: 700 clamp(72px, 10vw, 124px)/.86 Georgia, serif; letter-spacing: -.075em; }
+.turbia-eyebrow, .turbia-kicker { display: flex; align-items: center; gap: 10px; margin: 0 0 21px; color: var(--turbia-muted); font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.turbia-eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: var(--turbia-gold); box-shadow: 0 0 0 4px rgba(239, 189, 79, .16); }
+.turbia-hero h1 { margin: 0 0 22px; color: var(--turbia-text); font: 700 clamp(78px, 9.2vw, 116px)/.84 var(--display); letter-spacing: -.095em; }
 .turbia-hero h1 span { color: var(--turbia-gold); }
-.turbia-episode { display: flex; align-items: center; gap: 10px; margin-bottom: 21px; color: var(--turbia-gold); font: 600 14px var(--display); }
-.turbia-episode i { width: 22px; height: 1px; background: rgba(211, 170, 80, .6); }
-.turbia-hero-description { max-width: 485px; margin-bottom: 26px; color: #c1c3bf; font-size: 14px; line-height: 1.85; }
+.turbia-episode { display: flex; align-items: center; gap: 10px; margin-bottom: 19px; color: var(--turbia-gold); font: 600 13px var(--display); }
+.turbia-episode i { width: 27px; height: 1px; background: rgba(239, 189, 79, .7); }
+.turbia-hero-description { max-width: 435px; margin-bottom: 26px; color: #c1c3bf; font-size: 14px; line-height: 1.85; }
 .turbia-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
 .button-turbia { background: var(--turbia-gold); color: #171719; }
-.button-turbia:hover { background: #e2bf70; }
+.button-turbia:hover { background: #ffda80; }
 .turbia-text-link { color: #e4e3dc; font-size: 11px; font-weight: 700; text-underline-offset: 4px; }
 .turbia-facts { display: flex; flex-wrap: wrap; gap: 22px; margin: 33px 0 0; padding: 0; list-style: none; }
 .turbia-facts li { display: flex; align-items: center; gap: 8px; color: #bdc0bd; font-size: 10px; }
 .turbia-facts li span { color: var(--turbia-gold); font-size: 8px; font-weight: 700; }
-.turbia-hero-art { position: relative; margin: 0; padding: 0 12px 24px 0; }
-.turbia-hero-art img { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; border: 1px solid rgba(235, 222, 186, .28); box-shadow: 0 30px 70px rgba(0, 0, 0, .4); object-fit: cover; object-position: center; }
-.turbia-art-frame { position: absolute; top: 17px; right: 0; bottom: 7px; left: 18px; border: 1px solid rgba(211, 170, 80, .5); }
-.turbia-hero-art figcaption { position: absolute; right: 0; bottom: 0; padding: 8px 11px; background: var(--turbia-gold); color: #171719; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
-.turbia-section { padding: 94px 0; }
-.turbia-story { background: #f2efe7; color: #202322; }
-.turbia-kicker { margin-bottom: 17px; color: #787468; }
-.turbia-kicker span { color: #9c7a32; }
-.turbia-section-heading h2, .turbia-controls h2 { margin: 0; font-size: clamp(38px, 4.7vw, 57px); line-height: 1.05; letter-spacing: -.065em; }
-.turbia-section-heading h2 span, .turbia-controls h2 span { color: #a47d2f; }
-.turbia-story-grid { display: grid; grid-template-columns: 1.15fr .85fr; align-items: start; gap: 9%; margin: 32px 0 48px; }
-.turbia-story-lead { max-width: 600px; margin: 0; color: #424642; font-size: 15px; line-height: 1.85; }
-.turbia-demo-note { padding: 19px 21px; border-left: 2px solid #b38b38; background: #e8e4da; }
-.turbia-demo-note span { color: #827c6c; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
-.turbia-demo-note p { margin: 9px 0 0; color: #40433e; font-size: 11px; line-height: 1.75; }
+.turbia-hero-art { min-width: 0; margin: 0; }
+.turbia-character-stage { position: relative; min-height: 470px; overflow: hidden; isolation: isolate; border: 1px solid rgba(243, 239, 229, .18); background: #24292c; box-shadow: 0 30px 90px rgba(0, 0, 0, .38); }
+.turbia-character-stage::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(6, 11, 14, .3), transparent 36%, rgba(6, 11, 14, .57)), linear-gradient(90deg, rgba(6, 11, 14, .3), transparent 55%); content: ""; pointer-events: none; }
+.turbia-character-fallback { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.turbia-character-stage model-viewer { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; --poster-color: transparent; background: transparent; }
+.turbia-stage-index, .turbia-stage-label { position: absolute; z-index: 2; padding: 9px 11px; background: rgba(10, 15, 17, .78); color: #f2eee3; font-size: 8px; font-weight: 700; letter-spacing: .13em; pointer-events: none; }
+.turbia-stage-index { top: 17px; left: 17px; }
+.turbia-stage-label { right: 16px; bottom: 16px; color: var(--turbia-gold); }
+.turbia-hero-art figcaption { display: flex; justify-content: space-between; gap: 12px; padding-top: 12px; color: #aeb4b1; font-size: 8px; font-weight: 700; letter-spacing: .14em; }
+.turbia-section { padding: 100px 0; }
+.turbia-story { background: #efede5; color: #202322; }
+.turbia-kicker { margin-bottom: 17px; color: #747368; }
+.turbia-kicker span { color: #a57218; }
+.turbia-section-heading h2, .turbia-controls h2 { margin: 0; font-size: clamp(42px, 5vw, 63px); line-height: .98; letter-spacing: -.075em; }
+.turbia-section-heading h2 span, .turbia-controls h2 span { color: #a57218; }
+.turbia-story-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: start; gap: 9%; margin: 37px 0 52px; }
+.turbia-story-lead { max-width: 610px; margin: 0; color: #41443f; font-size: 15px; line-height: 1.9; }
+.turbia-demo-note { padding: 21px 23px; border-left: 3px solid #d5a333; background: #e3dfd4; }
+.turbia-demo-note span { color: #7a6540; font-size: 8px; font-weight: 700; letter-spacing: .13em; }
+.turbia-demo-note p { margin: 10px 0 0; color: #40433e; font-size: 11px; line-height: 1.75; }
 .turbia-feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.turbia-feature-grid article { position: relative; min-height: 218px; padding: 23px; border: 1px solid rgba(32, 35, 34, .15); background: rgba(255, 255, 255, .36); }
-.turbia-feature-grid article > span { color: #9c7a32; font-size: 8px; font-weight: 700; letter-spacing: .1em; }
-.turbia-feature-grid h3 { margin: 28px 0 10px; font-size: 21px; letter-spacing: -.05em; }
-.turbia-feature-grid p { max-width: 290px; margin: 0; color: #5b5e58; font-size: 10px; line-height: 1.8; }
-.turbia-feature-grid b { position: absolute; top: 17px; right: 20px; color: #c4a45f; font: 400 20px var(--display); }
-.turbia-gallery { background: #151a1e; }
-.turbia-gallery-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 35px; }
-.turbia-gallery-heading > p { max-width: 305px; margin: 0 0 5px; color: var(--turbia-muted); font-size: 11px; line-height: 1.8; }
-.turbia-gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.turbia-feature-grid article { position: relative; min-height: 220px; padding: 24px; border: 1px solid rgba(32, 35, 34, .16); background: rgba(255, 255, 255, .3); transition: transform .2s ease, background .2s ease; }
+.turbia-feature-grid article:hover { transform: translateY(-4px); background: #f8f6f0; }
+.turbia-feature-grid article > span { color: #927027; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+.turbia-feature-grid h3 { margin: 35px 0 10px; font-size: 22px; letter-spacing: -.055em; }
+.turbia-feature-grid p { max-width: 290px; margin: 0; color: #5b5e58; font-size: 11px; line-height: 1.8; }
+.turbia-feature-grid b { position: absolute; top: 17px; right: 20px; color: #c4a45f; font: 600 16px var(--display); }
+.turbia-gallery { background: #11171a; }
+.turbia-gallery-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 39px; }
+.turbia-gallery-heading h2 { color: var(--turbia-text); }
+.turbia-gallery-heading > p { max-width: 330px; margin: 0 0 5px; color: var(--turbia-muted); font-size: 11px; line-height: 1.8; }
+.turbia-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
 .turbia-gallery-grid figure { min-width: 0; margin: 0; }
-.turbia-gallery-image { display: grid; min-height: 260px; overflow: hidden; place-items: center; border: 1px solid rgba(226, 218, 198, .18); background: #0c1012; }
-.turbia-gallery-image img { display: block; width: 100%; height: 100%; max-height: 490px; object-fit: contain; }
-.turbia-gallery-grid figcaption { display: flex; align-items: center; gap: 10px; padding-top: 13px; color: #d8d9d4; font-size: 10px; }
+.turbia-gallery-image { aspect-ratio: 1.58; overflow: hidden; border: 1px solid rgba(226, 218, 198, .16); background: #0c1012; }
+.turbia-gallery-image img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+.turbia-gallery-grid figure:hover .turbia-gallery-image img { transform: scale(1.035); }
+.turbia-gallery-grid figcaption { display: flex; align-items: center; gap: 10px; padding-top: 14px; color: #d8d9d4; font-size: 10px; }
 .turbia-gallery-grid figcaption span { color: var(--turbia-gold); font-size: 8px; font-weight: 700; }
-.turbia-controls { background: #e7e2d5; color: #202322; }
+.turbia-controls { background: #e5e0d4; color: #202322; }
 .turbia-controls-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 10%; }
 .turbia-controls-layout > div:first-child > p:last-child { max-width: 390px; margin: 17px 0 0; color: #62645e; font-size: 12px; line-height: 1.8; }
 .turbia-control-list { display: grid; gap: 0; border-top: 1px solid rgba(32, 35, 34, .18); }
 .turbia-control-list > div { display: flex; min-height: 62px; align-items: center; gap: 6px; border-bottom: 1px solid rgba(32, 35, 34, .18); }
 .turbia-control-list kbd { display: inline-grid; min-width: 32px; height: 30px; margin-right: 3px; padding: 0 8px; place-items: center; border: 1px solid rgba(32, 35, 34, .24); background: #f5f2ea; color: #343732; font: 700 10px var(--body); }
 .turbia-control-list span { margin-left: 9px; color: #4a4d47; font-size: 10px; }
-.turbia-final-cta { padding: 82px 0; background: radial-gradient(ellipse at 50% 0, rgba(211, 170, 80, .15), transparent 52%), #0c1013; text-align: center; }
+.turbia-final-cta { padding: 90px 0; background: radial-gradient(ellipse at 50% 0, rgba(239, 189, 79, .17), transparent 55%), #0c1013; text-align: center; }
 .turbia-final-inner { display: flex; align-items: center; flex-direction: column; }
 .turbia-final-inner .turbia-kicker { margin-bottom: 15px; }
 .turbia-final-inner h2 { margin: 0 0 14px; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -.06em; }
@@ -682,7 +691,10 @@ h1 span, .section-heading h2 span, .contact-card h2 span { color: var(--cyan-dar
   .showcase-hero-inner { min-height: 590px; grid-template-columns: 1fr .78fr; gap: 2%; }
   .showcase-visual { min-height: 370px; }
   .showcase-orbit { width: 290px; height: 290px; }
-  .turbia-hero-inner { grid-template-columns: 1fr .8fr; gap: 4%; }
+  .turbia-hero-inner { grid-template-columns: 1fr; gap: 36px; }
+  .turbia-hero-art { width: min(100%, 740px); margin-inline: auto; }
+  .turbia-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .turbia-gallery-grid figure:last-child { grid-column: 1 / -1; }
   .turbia-story-grid { gap: 5%; }
 }
 
@@ -711,19 +723,22 @@ h1 span, .section-heading h2 span, .contact-card h2 span { color: var(--cyan-dar
   .showcase-video-section .showcase-section-heading h2 { font-size: 42px; }
   .showcase-final { padding: 65px 0 70px; }
   .showcase-final h2 { font-size: 46px; }
-  .turbia-hero { padding: 64px 0 45px; }
+  .turbia-hero { padding: 54px 0 43px; }
   .turbia-hero-inner { grid-template-columns: 1fr; gap: 35px; }
   .turbia-hero h1 { font-size: clamp(72px, 19vw, 100px); }
   .turbia-hero-description { font-size: 12px; }
   .turbia-facts { gap: 12px; margin-top: 25px; }
   .turbia-facts li { font-size: 8px; }
   .turbia-hero-art { width: min(100%, 440px); margin-inline: auto; }
+  .turbia-character-stage { min-height: 310px; aspect-ratio: 1.08; }
+  .turbia-hero-art figcaption { font-size: 7px; }
   .turbia-section { padding: 67px 0; }
   .turbia-section-heading h2, .turbia-controls h2 { font-size: 40px; }
   .turbia-story-grid, .turbia-controls-layout { grid-template-columns: 1fr; gap: 22px; }
   .turbia-story-grid { margin: 24px 0 30px; }
   .turbia-story-lead { font-size: 12px; }
   .turbia-feature-grid, .turbia-gallery-grid { grid-template-columns: 1fr; gap: 12px; }
+  .turbia-gallery-grid figure:last-child { grid-column: auto; }
   .turbia-feature-grid article { min-height: 0; padding: 21px; }
   .turbia-feature-grid h3 { margin-top: 19px; }
   .turbia-gallery-heading { align-items: flex-start; flex-direction: column; gap: 15px; }
