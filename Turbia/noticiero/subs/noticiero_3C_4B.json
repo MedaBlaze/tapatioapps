@@ -1,0 +1,236 @@
+{
+  "es": [
+    {
+      "s": 0.05,
+      "e": 1.05,
+      "text": "Buenas noches."
+    },
+    {
+      "s": 1.2,
+      "e": 4.05,
+      "text": "Esto es el especial informativo de Turbia Visión."
+    },
+    {
+      "s": 4.35,
+      "e": 7.95,
+      "text": "La marcha por el agua recorrió las calles de la ciudad"
+    },
+    {
+      "s": 7.95,
+      "e": 10.25,
+      "text": "y terminó en un operativo policial frente a Casa Ixtli."
+    },
+    {
+      "s": 10.45,
+      "e": 13.45,
+      "text": "Hay detenidos, heridos y una ciudad entera preguntando"
+    },
+    {
+      "s": 13.45,
+      "e": 15.65,
+      "text": "qué fue lo que pasó."
+    },
+    {
+      "s": 16.05,
+      "e": 18.65,
+      "text": "Todo comenzó como una protesta pacífica."
+    },
+    {
+      "s": 18.65,
+      "e": 24.2,
+      "text": "Vecinos de colonias que llevan meses recibiendo agua turbia salieron a exigir respuestas."
+    },
+    {
+      "s": 24.55,
+      "e": 30.7,
+      "text": "La marcha avanzó hasta Casa Ixtli, donde los esperaba un cerco de policías antimotines."
+    },
+    {
+      "s": 31.15,
+      "e": 37.3,
+      "text": "Según testigos, la tensión subió cuando un grupo de encapuchados rompió la formación policial."
+    },
+    {
+      "s": 37.6,
+      "e": 42.55,
+      "text": "Entonces llegaron el gas lacrimógeno, el chorro de agua y los macanazos."
+    },
+    {
+      "s": 42.85,
+      "e": 45.15,
+      "text": "La calle se convirtió en una estampida."
+    },
+    {
+      "s": 45.53,
+      "e": 49.35,
+      "text": "Mientras tanto, organizaciones civiles ya exigen la liberación de los detenidos"
+    },
+    {
+      "s": 49.35,
+      "e": 52.65,
+      "text": "y aseguran que las capturas fueron arbitrarias."
+    },
+    {
+      "s": 53.15,
+      "e": 57.25,
+      "text": "Entre los capturados, injustamente en Casa Ixtli, se encuentran Rosa y Ernesto,"
+    },
+    {
+      "s": 57.25,
+      "e": 61.35,
+      "text": "una mujer y un adulto mayor que forcejeaban con los policías."
+    },
+    {
+      "s": 61.88,
+      "e": 67.53,
+      "text": "También se conoció el caso de Luis, un joven que fue golpeado en la cabeza durante la estampida."
+    },
+    {
+      "s": 68.13,
+      "e": 74.53,
+      "text": "Testigos aseguran que quedó tendido en la calle y que nadie se detuvo a auxiliarlo mientras la gente corría."
+    },
+    {
+      "s": 75.08,
+      "e": 78.23,
+      "text": "Casa Ixtli no ha emitido ninguna declaración."
+    },
+    {
+      "s": 78.48,
+      "e": 82.93,
+      "text": "La policía asegura que el operativo fue en respuesta a actos vandálicos."
+    },
+    {
+      "s": 83.08,
+      "e": 86.48,
+      "text": "Mientras tanto, en las colonias el agua sigue saliendo turbia."
+    },
+    {
+      "s": 86.58,
+      "e": 87.78,
+      "text": "Seguiremos informando."
+    },
+    {
+      "s": 87.83,
+      "e": 88.73,
+      "text": "Buenas noches."
+    }
+  ],
+  "en": [
+    {
+      "s": 0.05,
+      "e": 1.05,
+      "text": "Good evening."
+    },
+    {
+      "s": 1.2,
+      "e": 4.05,
+      "text": "This is Turbia Visión's special news report."
+    },
+    {
+      "s": 4.35,
+      "e": 7.95,
+      "text": "The water march made its way through the city streets"
+    },
+    {
+      "s": 7.95,
+      "e": 10.25,
+      "text": "and ended in a police operation outside Casa Ixtli."
+    },
+    {
+      "s": 10.45,
+      "e": 13.45,
+      "text": "People have been detained and injured, and a whole city is asking"
+    },
+    {
+      "s": 13.45,
+      "e": 15.65,
+      "text": "what happened."
+    },
+    {
+      "s": 16.05,
+      "e": 18.65,
+      "text": "It all began as a peaceful protest."
+    },
+    {
+      "s": 18.65,
+      "e": 24.2,
+      "text": "Residents of neighborhoods that have been getting cloudy water for months came out to demand answers."
+    },
+    {
+      "s": 24.55,
+      "e": 30.7,
+      "text": "The march advanced to Casa Ixtli, where a line of riot police was waiting."
+    },
+    {
+      "s": 31.15,
+      "e": 37.3,
+      "text": "According to witnesses, tensions rose when a group of masked demonstrators broke the police line."
+    },
+    {
+      "s": 37.6,
+      "e": 42.55,
+      "text": "Then came the tear gas, the water cannon and the baton blows."
+    },
+    {
+      "s": 42.85,
+      "e": 45.15,
+      "text": "The street turned into a stampede."
+    },
+    {
+      "s": 45.53,
+      "e": 49.35,
+      "text": "Meanwhile, civil organizations are already demanding the release of those detained"
+    },
+    {
+      "s": 49.35,
+      "e": 52.65,
+      "text": "and say the arrests were arbitrary."
+    },
+    {
+      "s": 53.15,
+      "e": 57.25,
+      "text": "Among those unjustly detained at Casa Ixtli are Rosa and Ernesto,"
+    },
+    {
+      "s": 57.25,
+      "e": 61.35,
+      "text": "a woman and an elderly man who were struggling with the police."
+    },
+    {
+      "s": 61.88,
+      "e": 67.53,
+      "text": "The case of Luis also came to light, a young man who was hit on the head during the stampede."
+    },
+    {
+      "s": 68.13,
+      "e": 74.53,
+      "text": "Witnesses say he was left lying in the street and nobody stopped to help him as people ran."
+    },
+    {
+      "s": 75.08,
+      "e": 78.23,
+      "text": "Casa Ixtli has not issued any statement."
+    },
+    {
+      "s": 78.48,
+      "e": 82.93,
+      "text": "Police say the operation was a response to acts of vandalism."
+    },
+    {
+      "s": 83.08,
+      "e": 86.48,
+      "text": "Meanwhile, in the neighborhoods, the water is still coming out cloudy."
+    },
+    {
+      "s": 86.58,
+      "e": 87.78,
+      "text": "We will keep you informed."
+    },
+    {
+      "s": 87.83,
+      "e": 88.73,
+      "text": "Good evening."
+    }
+  ]
+}
