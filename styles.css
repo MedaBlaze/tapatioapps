@@ -507,6 +507,8 @@ h1 span, .section-heading h2 span, .contact-card h2 span { color: var(--cyan-dar
 .portfolio-shooting .portfolio-art img { object-fit: cover; }
 .portfolio-turbia .portfolio-art { background: #101317; }
 .portfolio-turbia .portfolio-art img { object-fit: cover; }
+.portfolio-buscapatas .portfolio-art { background: radial-gradient(circle at 50% 45%, #e8f3ee, #d6e8df); }
+.buscapatas-mark { width: 92px; height: 92px; fill: #236d58; }
 .portfolio-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 23px 24px 24px; }
 .portfolio-copy .project-meta-label { margin-bottom: 10px; font-size: 8px; }
 .portfolio-copy h3 { margin-bottom: 10px; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.08; letter-spacing: -.055em; }

@@ -23,9 +23,3 @@ if (year) {
   year.textContent = String(new Date().getFullYear());
 }
 
-const turbiaCharacter = document.querySelector("#turbia-character");
-if (turbiaCharacter && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  customElements.whenDefined("model-viewer").then(() => {
-    turbiaCharacter.setAttribute("autoplay", "");
-  });
-}
